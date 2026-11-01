@@ -1,4 +1,4 @@
-# halostatue/fish-machine-config Changelog
+# Halostatue/fish-Machine-Config Changelog
 
 ## 1.0.2 / 2025-01-04
 
