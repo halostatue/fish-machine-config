@@ -1,4 +1,4 @@
-# halostatue/fish-machine-config
+# Halostatue/fish-Machine-Config
 
 [![Version][version]](https://github.com/halostatue/fish-machine-config/releases)
 [![MIT](https://img.shields.io/badge/licence-MIT-blue?style=for-the-badge "MIT")](https://github.com/halostatue/fish-machine-config/blob/main/LICENCE.md)
@@ -34,17 +34,17 @@ This would be used in your `$HOME/.config/fish/config.fish` startup script.
 
 ## Licence
 
-[MIT](./LICENCE.md)
+[MIT](LICENCE.md)
 
 ## Change Log
 
-[CHANGELOG](./CHANGELOG.md)
+[CHANGELOG](CHANGELOG.md)
 
 ## Contributing
 
-- [Contributing](./CONTRIBUTING.md)
-- [Contributors](./CONTRIBUTORS.md)
-- [Code of Conduct](./CODE_OF_CONDUCT.md)
+- [Contributing](CONTRIBUTING.md)
+- [Contributors](CONTRIBUTORS.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
 
 [shell]: https://fishshell.com 'friendly interactive shell'
 [fisher]: https://github.com/jorgebucaran/fisher
